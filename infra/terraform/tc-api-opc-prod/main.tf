@@ -57,9 +57,9 @@ module "tc-opc-prod" {
   db_name             = "tcapi"
   db_user_name        = "tcapi"
   db_instance_class   = "db.t3.medium"
-  db_version          = "17.9"
+  db_version          = "17.7"
   dns_namespace       = "tc-api.local"
-  site_domain         = "api.tctalent.org"
+  site_domain         = "api.plus.tctalent.org"
   vanta_user_data_stored = "Empty - migration target for tc-api-one in TBB account"
 
   # TC-1526: CloudWatch alarm coverage for ALB and RDS
@@ -67,7 +67,7 @@ module "tc-opc-prod" {
   alarm_sns_topic_arn       = data.aws_sns_topic.alarms.arn
 
   # SSM-backed (stored in SSM, injected into ECS task)
-  tc_api_url          = "https://tctalent.org/api/admin"
+  tc_api_url          = "https://plus.tctalent.org/api/admin"
   tc_search_id        = 3434
   tc_username         = "tc-api"
   tc_password         = var.tc_password
