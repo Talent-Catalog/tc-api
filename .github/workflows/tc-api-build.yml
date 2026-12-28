@@ -6,7 +6,7 @@ name: tc-api-build
 on:
   push:
     branches:
-      - '*'
+      - '**'
       - '!staging'
       - '!master'
 
